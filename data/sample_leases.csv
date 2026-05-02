@@ -1,0 +1,6 @@
+﻿"lease_id,port,terminal_operator,lease_type,annual_expected_payment,annual_actual_payment,payment_status"
+"1,Apapa,Apapa Terminal Ltd,Terminal Lease,1200000000,1150000000,Partially Paid"
+"2,Tin Can,Tin Can Logistics Ltd,Terminal Lease,950000000,950000000,Paid"
+"3,Onne,Onne Oil Services Ltd,Oil & Gas Terminal,1500000000,1400000000,Partially Paid"
+"4,Calabar,Calabar Port Services,Terminal Lease,500000000,450000000,Partially Paid"
+"5,Warri,Warri Marine Terminal,Terminal Lease,650000000,600000000,Partially Paid"

@@ -1,0 +1,10 @@
+[data-testid="stSidebarNav"] {
+    display: none !important;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    max-width: 100% !important;
+}
